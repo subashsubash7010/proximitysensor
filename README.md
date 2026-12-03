@@ -29,7 +29,7 @@ Step 7: Save and run the application.
 ```
 /*
 Program to print the process of proximitysensor in android mobile devices”.
-Developed by: Ahamed Subash M 
+Developed by: Subash M 
 Registeration Number : 212224220109
 */
 ```
